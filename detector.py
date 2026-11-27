@@ -9,6 +9,8 @@ import tldextract
 from xgboost import XGBClassifier
 
 MODEL_DIR = Path(__file__).parent / "models"
+if not MODEL_DIR.exists():                 # files uploaded at repo root
+    MODEL_DIR = Path(__file__).parent
 _extract = tldextract.TLDExtract(suffix_list_urls=())   # bundled suffix list, no network needed
 
 FREE_HOSTS = {"firebaseapp.com", "web.app", "weebly.com", "weeblysite.com", "workers.dev",
