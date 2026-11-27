@@ -1,0 +1,1 @@
+["host_length", "domain_length", "num_subdomains", "num_dots", "num_hyphens", "num_digits", "digit_ratio", "is_ip", "suspicious_tld", "free_hosting", "brand_misplaced", "keyword_in_host", "has_punycode", "domain_entropy", "subdomain_length", "host_entropy"]

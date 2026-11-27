@@ -1,0 +1,5 @@
+streamlit
+xgboost>=3.4
+scikit-learn
+pandas
+tldextract
